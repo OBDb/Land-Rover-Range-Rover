@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220317
+test_cases:
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E80562031707AE
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: '7E8056203174895'
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E80562031748A5
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: '7E8056203174967'
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: '7E8056203174988'
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E80562031749AC
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E8056203174AF2
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0.00305
+  response: 7E8056203174B4C

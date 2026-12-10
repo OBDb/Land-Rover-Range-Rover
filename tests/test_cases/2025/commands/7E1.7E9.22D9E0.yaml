@@ -1,0 +1,32 @@
+command_id: 7E1.7E9.22D9E0
+test_cases:
+- expected_values:
+    RR_ENG_TQ: -36
+  response: 7E90462D9E010
+- expected_values:
+    RR_ENG_TQ: -24
+  response: 7E90462D9E013
+- expected_values:
+    RR_ENG_TQ: 0
+  response: 7E90462D9E019
+- expected_values:
+    RR_ENG_TQ: 60
+  response: 7E90462D9E028
+- expected_values:
+    RR_ENG_TQ: 64
+  response: 7E90462D9E029
+- expected_values:
+    RR_ENG_TQ: 88
+  response: 7E90462D9E02F
+- expected_values:
+    RR_ENG_TQ: 104
+  response: 7E90462D9E033
+- expected_values:
+    RR_ENG_TQ: 120
+  response: 7E90462D9E037
+- expected_values:
+    RR_ENG_TQ: 148
+  response: 7E90462D9E03E
+- expected_values:
+    RR_ENG_TQ: 152
+  response: 7E90462D9E03F

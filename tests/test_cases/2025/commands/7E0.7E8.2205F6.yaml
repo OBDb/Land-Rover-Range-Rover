@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2205F6
+test_cases:
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 83
+  response: 7E8046205F67B
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 84
+  response: 7E8046205F67C
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 85
+  response: 7E8046205F67D
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 86
+  response: 7E8046205F67E
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 87
+  response: 7E8046205F67F
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 88
+  response: 7E8046205F680
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 89
+  response: 7E8046205F681
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 96
+  response: 7E8046205F688
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 97
+  response: 7E8046205F689
