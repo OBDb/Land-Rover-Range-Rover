@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.220415
+test_cases:
+- expected_values:
+    RR_EOP: 277
+  response: '7E8056204150115'
+- expected_values:
+    RR_EOP: 294
+  response: '7E8056204150126'
+- expected_values:
+    RR_EOP: 297
+  response: '7E8056204150129'
+- expected_values:
+    RR_EOP: 300
+  response: 7E805620415012C
+- expected_values:
+    RR_EOP: 301
+  response: 7E805620415012D
+- expected_values:
+    RR_EOP: 303
+  response: 7E805620415012F
+- expected_values:
+    RR_EOP: 306
+  response: '7E8056204150132'
+- expected_values:
+    RR_EOP: 308
+  response: '7E8056204150134'
+- expected_values:
+    RR_EOP: 322
+  response: '7E8056204150142'
+- expected_values:
+    RR_EOP: 401
+  response: '7E8056204150191'

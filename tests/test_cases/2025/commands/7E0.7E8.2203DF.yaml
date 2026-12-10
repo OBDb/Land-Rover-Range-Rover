@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203DF
+test_cases:
+- expected_values:
+    RR_BOOST_P_ACTUATOR_REQUIRED: 0
+  response: 7E8056203DF0000
+- expected_values:
+    RR_BOOST_P_ACTUATOR_REQUIRED: 46.59342
+  response: 7E8056203DF7747
+- expected_values:
+    RR_BOOST_P_ACTUATOR_REQUIRED: 46.70329
+  response: 7E8056203DF778F
+- expected_values:
+    RR_BOOST_P_ACTUATOR_REQUIRED: 48.03388
+  response: 7E8056203DF7AF7

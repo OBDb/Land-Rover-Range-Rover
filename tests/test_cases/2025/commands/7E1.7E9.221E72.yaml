@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.221E72
+test_cases:
+- expected_values:
+    RR_TURBINE_SPD: 672
+  response: 7E904621E7215
+- expected_values:
+    RR_TURBINE_SPD: 704
+  response: 7E904621E7216
+- expected_values:
+    RR_TURBINE_SPD: 1248
+  response: 7E904621E7227
+- expected_values:
+    RR_TURBINE_SPD: 1280
+  response: 7E904621E7228
+- expected_values:
+    RR_TURBINE_SPD: 1344
+  response: 7E904621E722A
+- expected_values:
+    RR_TURBINE_SPD: 1504
+  response: 7E904621E722F
+- expected_values:
+    RR_TURBINE_SPD: 1568
+  response: 7E904621E7231
+- expected_values:
+    RR_TURBINE_SPD: 1600
+  response: 7E904621E7232
+- expected_values:
+    RR_TURBINE_SPD: 1696
+  response: 7E904621E7235

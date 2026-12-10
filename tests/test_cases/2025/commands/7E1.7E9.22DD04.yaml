@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.22DD04
+test_cases:
+- expected_values:
+    RR_CAR_T: 27
+  response: 7E90462DD0443
+- expected_values:
+    RR_CAR_T: 28
+  response: 7E90462DD0444
+- expected_values:
+    RR_CAR_T: 30
+  response: 7E90462DD0446
+- expected_values:
+    RR_CAR_T: 31
+  response: 7E90462DD0447
+- expected_values:
+    RR_CAR_T: 32
+  response: 7E90462DD0448
+- expected_values:
+    RR_CAR_T: 33
+  response: 7E90462DD0449
