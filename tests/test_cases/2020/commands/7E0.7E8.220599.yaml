@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220599
+test_cases:
+- expected_values:
+    RR_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059900000000'
+- expected_values:
+    RR_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059900010000'
+- expected_values:
+    RR_TURBOCHARGER_T_TOO: 0
+  response: '7E80762059910010000'

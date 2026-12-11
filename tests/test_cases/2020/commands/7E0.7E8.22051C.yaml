@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22051C
+test_cases:
+- expected_values:
+    RR_AIR_CHG_T: 12
+  response: 7E80462051C34
+- expected_values:
+    RR_AIR_CHG_T: 15
+  response: 7E80462051C37
+- expected_values:
+    RR_AIR_CHG_T: 19
+  response: 7E80462051C3B

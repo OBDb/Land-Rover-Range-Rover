@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220415
+test_cases:
+- expected_values:
+    RR_EOP: 312
+  response: '7E8056204150138'
+- expected_values:
+    RR_EOP: 330
+  response: 7E805620415014A
+- expected_values:
+    RR_EOP: 369
+  response: '7E8056204150171'

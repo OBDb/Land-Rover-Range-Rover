@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220317
+test_cases:
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: '7E8056203170000'

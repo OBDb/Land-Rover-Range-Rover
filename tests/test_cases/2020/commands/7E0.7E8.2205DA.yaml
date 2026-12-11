@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2205DA
+test_cases:
+- expected_values:
+    RR_CLT_PMP_VARIABLE: 0
+  response: 7E8046205DA42
+- expected_values:
+    RR_CLT_PMP_VARIABLE: 0.392
+  response: 7E8046205DA45
+- expected_values:
+    RR_CLT_PMP_VARIABLE: 0
+  response: 7E8046205DAAA

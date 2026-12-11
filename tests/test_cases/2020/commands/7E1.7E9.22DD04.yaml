@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22DD04
+test_cases:
+- expected_values:
+    RR_CAR_T: 13
+  response: 7E90462DD0435
