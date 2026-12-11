@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E00
+test_cases:
+- expected_values:
+    RR_CALC_ENG_TQ: 114.8
+  response: 7E805621E00047C
+- expected_values:
+    RR_CALC_ENG_TQ: 133.4
+  response: 7E805621E000536
+- expected_values:
+    RR_CALC_ENG_TQ: 199.3
+  response: 7E805621E0007C9

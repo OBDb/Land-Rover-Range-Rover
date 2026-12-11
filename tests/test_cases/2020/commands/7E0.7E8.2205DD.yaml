@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2205DD
+test_cases:
+- expected_values:
+    RR_CYL_T: -39
+  response: 7E8046205DD29
+- expected_values:
+    RR_CYL_T: -39
+  response: 7E8046205DD2F
+- expected_values:
+    RR_CYL_T: -39
+  response: 7E8046205DD35
