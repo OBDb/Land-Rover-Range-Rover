@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.220429
 test_cases:
 - expected_values:
+    RR_FUEL_T_SENS: 26.9568
+  response: 7E80562042906C0
+- expected_values:
+    RR_FUEL_T_SENS: 27.7056
+  response: 7E80562042906F0
+- expected_values:
     RR_FUEL_T_SENS: 85.3632
   response: '7E8056204291560'
 - expected_values:
