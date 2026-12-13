@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     RR_EOP: 369
   response: '7E8056204150171'
+- expected_values:
+    RR_EOP: 389
+  response: '7E8056204150185'
+- expected_values:
+    RR_EOP: 441
+  response: 7E80562041501B9

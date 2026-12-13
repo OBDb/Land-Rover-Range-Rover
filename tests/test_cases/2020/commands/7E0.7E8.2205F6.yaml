@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.2205F6
 test_cases:
 - expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 10
+  response: 7E8046205F632
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 11
+  response: 7E8046205F633
+- expected_values:
+    RR_VARIABLE_VLV_CTRL_T: 12
+  response: 7E8046205F634
+- expected_values:
     RR_VARIABLE_VLV_CTRL_T: 16
   response: 7E8046205F638
 - expected_values:
