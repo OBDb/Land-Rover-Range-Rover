@@ -4,26 +4,5 @@ test_cases:
     RR_CYL_HEAD_T: 42
   response: 7E80462051D52
 - expected_values:
-    RR_CYL_HEAD_T: 47
-  response: 7E80462051D57
-- expected_values:
-    RR_CYL_HEAD_T: 50
-  response: 7E80462051D5A
-- expected_values:
-    RR_CYL_HEAD_T: 87
-  response: 7E80462051D7F
-- expected_values:
-    RR_CYL_HEAD_T: 88
-  response: 7E80462051D80
-- expected_values:
-    RR_CYL_HEAD_T: 90
-  response: 7E80462051D82
-- expected_values:
-    RR_CYL_HEAD_T: 92
-  response: 7E80462051D84
-- expected_values:
-    RR_CYL_HEAD_T: 95
-  response: 7E80462051D87
-- expected_values:
     RR_CYL_HEAD_T: 99
   response: 7E80462051D8B

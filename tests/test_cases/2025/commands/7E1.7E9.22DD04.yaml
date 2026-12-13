@@ -7,6 +7,9 @@ test_cases:
     RR_CAR_T: 25
   response: 7E90462DD0441
 - expected_values:
+    RR_CAR_T: 26
+  response: 7E90462DD0442
+- expected_values:
     RR_CAR_T: 27
   response: 7E90462DD0443
 - expected_values:
