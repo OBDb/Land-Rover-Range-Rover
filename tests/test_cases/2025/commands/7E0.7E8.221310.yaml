@@ -4,8 +4,8 @@ test_cases:
     RR_EOT_ESTIMATED: 26.24
   response: 7E80562131019E0
 - expected_values:
-    RR_EOT_ESTIMATED: 77.63
-  response: 7E8056213102DF3
+    RR_EOT_ESTIMATED: 80.24
+  response: 7E8056213102EF8
 - expected_values:
     RR_EOT_ESTIMATED: 80.35
   response: 7E8056213102F03
