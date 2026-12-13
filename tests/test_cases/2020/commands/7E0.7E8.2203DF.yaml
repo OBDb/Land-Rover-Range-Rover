@@ -4,5 +4,8 @@ test_cases:
     RR_BOOST_P_ACTUATOR_REQUIRED: 0
   response: 7E8056203DF0000
 - expected_values:
+    RR_BOOST_P_ACTUATOR_REQUIRED: 56.45686
+  response: 7E8056203DF9087
+- expected_values:
     RR_BOOST_P_ACTUATOR_REQUIRED: 61.70596
   response: 7E8056203DF9DF7

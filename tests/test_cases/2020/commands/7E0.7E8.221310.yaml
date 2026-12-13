@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.221310
 test_cases:
 - expected_values:
+    RR_EOT_ESTIMATED: 11.35
+  response: 7E805621310140F
+- expected_values:
+    RR_EOT_ESTIMATED: 13.44
+  response: 7E80562131014E0
+- expected_values:
+    RR_EOT_ESTIMATED: 17.24
+  response: 7E805621310165C
+- expected_values:
     RR_EOT_ESTIMATED: 19.04
   response: '7E8056213101710'
 - expected_values:
