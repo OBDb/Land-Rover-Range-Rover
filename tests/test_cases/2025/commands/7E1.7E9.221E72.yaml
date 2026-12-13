@@ -13,6 +13,9 @@ test_cases:
     RR_TURBINE_SPD: 1280
   response: 7E904621E7228
 - expected_values:
+    RR_TURBINE_SPD: 1312
+  response: 7E904621E7229
+- expected_values:
     RR_TURBINE_SPD: 1344
   response: 7E904621E722A
 - expected_values:

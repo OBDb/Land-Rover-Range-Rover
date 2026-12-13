@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.22051D
 test_cases:
 - expected_values:
+    RR_CYL_HEAD_T: 42
+  response: 7E80462051D52
+- expected_values:
+    RR_CYL_HEAD_T: 47
+  response: 7E80462051D57
+- expected_values:
+    RR_CYL_HEAD_T: 50
+  response: 7E80462051D5A
+- expected_values:
     RR_CYL_HEAD_T: 87
   response: 7E80462051D7F
 - expected_values:

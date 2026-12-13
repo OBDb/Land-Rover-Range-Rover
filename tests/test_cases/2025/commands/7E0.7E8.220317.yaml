@@ -5,6 +5,12 @@ test_cases:
   response: 7E80562031707AE
 - expected_values:
     RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E8056203173E7D
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
+  response: 7E8056203173E99
+- expected_values:
+    RR_EXH_CAM_POS_ACTUATOR_B_1: 0
   response: '7E8056203174895'
 - expected_values:
     RR_EXH_CAM_POS_ACTUATOR_B_1: 0
