@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.22D9E0
 test_cases:
 - expected_values:
-    RR_ENG_TQ: -24
-  response: 7E90462D9E013
+    RR_ENG_TQ: -28
+  response: 7E90462D9E012
 - expected_values:
     RR_ENG_TQ: 120
   response: 7E90462D9E037

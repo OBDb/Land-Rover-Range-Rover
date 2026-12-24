@@ -16,5 +16,8 @@ test_cases:
     RR_RANGE_ROVER_197C_RAW: 2390
   response: 7690562197C0956
 - expected_values:
+    RR_RANGE_ROVER_197C_RAW: 2550
+  response: 7690562197C09F6
+- expected_values:
     RR_RANGE_ROVER_197C_RAW: 2740
   response: 7690562197C0AB4

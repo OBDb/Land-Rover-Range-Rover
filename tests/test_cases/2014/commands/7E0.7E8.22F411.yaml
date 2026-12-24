@@ -4,29 +4,5 @@ test_cases:
     RR_RANGE_ROVER_THROTTLE_POS: 0
   response: 7E80462F41100
 - expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 12.94118
-  response: 7E80462F41121
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 13.33333
-  response: 7E80462F41122
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 14.11765
-  response: 7E80462F41124
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 14.5098
-  response: 7E80462F41125
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 14.90196
-  response: 7E80462F41126
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 15.29412
-  response: 7E80462F41127
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 16.07843
-  response: 7E80462F41129
-- expected_values:
-    RR_RANGE_ROVER_THROTTLE_POS: 16.47059
-  response: 7E80462F4112A
-- expected_values:
     RR_RANGE_ROVER_THROTTLE_POS: 19.21569
   response: 7E80462F41131

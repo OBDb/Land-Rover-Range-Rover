@@ -4,6 +4,9 @@ test_cases:
     RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 100
   response: 7E8046203E664
 - expected_values:
+    RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 102
+  response: 7E8046203E666
+- expected_values:
     RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 120
   response: 7E8046203E678
 - expected_values:

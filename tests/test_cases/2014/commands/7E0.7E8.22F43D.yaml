@@ -4,23 +4,8 @@ test_cases:
     RR_RANGE_ROVER_CAT_TEMP_B2: 442.4
   response: 7E80562F43D12D8
 - expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 476.5
-  response: 7E80562F43D142D
-- expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 479.6
-  response: 7E80562F43D144C
-- expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 488.1
-  response: 7E80562F43D14A1
-- expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 490.7
-  response: 7E80562F43D14BB
-- expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 508
-  response: 7E80562F43D1568
-- expected_values:
-    RR_RANGE_ROVER_CAT_TEMP_B2: 520.6
-  response: 7E80562F43D15E6
+    RR_RANGE_ROVER_CAT_TEMP_B2: 520.9
+  response: 7E80562F43D15E9
 - expected_values:
     RR_RANGE_ROVER_CAT_TEMP_B2: 523.8
   response: 7E80562F43D1606

@@ -4,6 +4,9 @@ test_cases:
     RR_RANGE_ROVER_D11C_RAW: 91
   response: 7690462D11C5B
 - expected_values:
+    RR_RANGE_ROVER_D11C_RAW: 95
+  response: 7690462D11C5F
+- expected_values:
     RR_RANGE_ROVER_D11C_RAW: 98
   response: 7690462D11C62
 - expected_values:

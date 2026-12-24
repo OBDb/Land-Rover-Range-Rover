@@ -16,5 +16,8 @@ test_cases:
     RR_RANGE_ROVER_EVAP_PURGE: 46.27451
   response: 7E80462F42E76
 - expected_values:
+    RR_RANGE_ROVER_EVAP_PURGE: 46.66667
+  response: 7E80462F42E77
+- expected_values:
     RR_RANGE_ROVER_EVAP_PURGE: 49.41176
   response: 7E80462F42E7E

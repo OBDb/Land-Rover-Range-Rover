@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220396
 test_cases:
 - expected_values:
+    RR_DIST_NEXT: 17381
+  response: 7E80562039643E5
+- expected_values:
     RR_DIST_NEXT: 17454
   response: 7E805620396442E
