@@ -4,5 +4,5 @@ test_cases:
     RR_RANGE_ROVER_LOAD_CALC: 0
   response: 7E80462F40400
 - expected_values:
-    RR_RANGE_ROVER_LOAD_CALC: 40.78431
-  response: 7E80462F40468
+    RR_RANGE_ROVER_LOAD_CALC: 41.56863
+  response: 7E80462F4046A

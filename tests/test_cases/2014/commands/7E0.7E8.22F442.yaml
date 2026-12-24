@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_BAT_V: 13.523
+  response: 7E80562F44234D3
+- expected_values:
     RR_RANGE_ROVER_BAT_V: 13.97
   response: 7E80562F4423692
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_BAT_V: 14.253
   response: 7E80562F44237AD
+- expected_values:
+    RR_RANGE_ROVER_BAT_V: 14.277
+  response: 7E80562F44237C5

@@ -5,6 +5,9 @@ test_cases:
   response: 7E8076205990000C000
 - expected_values:
     RR_TURBOCHARGER_T_TOO: 0
+  response: 7E8076205990001C000
+- expected_values:
+    RR_TURBOCHARGER_T_TOO: 0
   response: 7E8076205990008C000
 - expected_values:
     RR_TURBOCHARGER_T_TOO: 0

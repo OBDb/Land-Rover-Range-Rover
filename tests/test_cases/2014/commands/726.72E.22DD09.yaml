@@ -13,6 +13,9 @@ test_cases:
     RR_RANGE_ROVER_VSS_726: 3
   response: 72E0462DD0903
 - expected_values:
+    RR_RANGE_ROVER_VSS_726: 4
+  response: 72E0462DD0904
+- expected_values:
     RR_RANGE_ROVER_VSS_726: 5
   response: 72E0462DD0905
 - expected_values:

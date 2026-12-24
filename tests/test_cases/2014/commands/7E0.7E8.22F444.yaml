@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_EQ_RATIO: 0.99997
   response: 7E80562F4447FFF
+- expected_values:
+    RR_RANGE_ROVER_EQ_RATIO: 1.9999
+  response: 7E80562F444FFFF

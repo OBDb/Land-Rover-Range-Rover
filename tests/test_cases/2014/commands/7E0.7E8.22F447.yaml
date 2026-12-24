@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_THROTTLE_B: 22.35294
   response: 7E80462F44739
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_B: 29.80392
+  response: 7E80462F4474C

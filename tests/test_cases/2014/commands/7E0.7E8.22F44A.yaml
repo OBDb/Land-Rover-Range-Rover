@@ -4,6 +4,9 @@ test_cases:
     RR_RANGE_ROVER_PEDAL_E: 15.68627
   response: 7E80462F44A28
 - expected_values:
+    RR_RANGE_ROVER_PEDAL_E: 22.7451
+  response: 7E80462F44A3A
+- expected_values:
     RR_RANGE_ROVER_PEDAL_E: 25.4902
   response: 7E80462F44A41
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_PEDAL_E: 27.84314
   response: 7E80462F44A47
+- expected_values:
+    RR_RANGE_ROVER_PEDAL_E: 32.94118
+  response: 7E80462F44A54
 - expected_values:
     RR_RANGE_ROVER_PEDAL_E: 33.33333
   response: 7E80462F44A55
