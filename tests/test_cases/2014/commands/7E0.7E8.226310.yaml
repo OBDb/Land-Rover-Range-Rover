@@ -4,5 +4,11 @@ test_cases:
     RR_GEAR_DISPLAY_RAW_CNT: 0
   response: '7E80462631000'
 - expected_values:
+    RR_GEAR_DISPLAY_RAW_CNT: 1
+  response: '7E80462631001'
+- expected_values:
     RR_GEAR_DISPLAY_RAW_CNT: 3
   response: '7E80462631003'
+- expected_values:
+    RR_GEAR_DISPLAY_RAW_CNT: 15
+  response: 7E8046263100F

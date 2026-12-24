@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     RR_AIR_CHG_T: 64
   response: 7E80462051C68
+- expected_values:
+    RR_AIR_CHG_T: 65
+  response: 7E80462051C69
+- expected_values:
+    RR_AIR_CHG_T: 69
+  response: 7E80462051C6D
+- expected_values:
+    RR_AIR_CHG_T: 70
+  response: 7E80462051C6E

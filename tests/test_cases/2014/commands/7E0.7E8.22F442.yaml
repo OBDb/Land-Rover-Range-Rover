@@ -4,8 +4,20 @@ test_cases:
     RR_RANGE_ROVER_BAT_V: 13.97
   response: 7E80562F4423692
 - expected_values:
+    RR_RANGE_ROVER_BAT_V: 14.041
+  response: 7E80562F44236D9
+- expected_values:
     RR_RANGE_ROVER_BAT_V: 14.088
   response: 7E80562F4423708
+- expected_values:
+    RR_RANGE_ROVER_BAT_V: 14.159
+  response: 7E80562F442374F
+- expected_values:
+    RR_RANGE_ROVER_BAT_V: 14.206
+  response: 7E80562F442377E
+- expected_values:
+    RR_RANGE_ROVER_BAT_V: 14.229
+  response: 7E80562F4423795
 - expected_values:
     RR_RANGE_ROVER_BAT_V: 14.253
   response: 7E80562F44237AD

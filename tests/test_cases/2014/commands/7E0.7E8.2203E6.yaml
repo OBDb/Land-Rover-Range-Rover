@@ -1,8 +1,17 @@
 command_id: 7E0.7E8.2203E6
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 100
+  response: 7E8046203E664
+- expected_values:
+    RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 120
+  response: 7E8046203E678
+- expected_values:
     RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 121
   response: 7E8046203E679
+- expected_values:
+    RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 123
+  response: 7E8046203E67B
 - expected_values:
     RR_RANGE_ROVER_MEASURED_OIL_LEVEL: 125
   response: 7E8046203E67D

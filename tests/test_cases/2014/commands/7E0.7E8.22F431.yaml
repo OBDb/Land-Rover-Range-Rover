@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_DIST_SINCE_CLR: 220
   response: 7E80562F43100DC
+- expected_values:
+    RR_RANGE_ROVER_DIST_SINCE_CLR: 223
+  response: 7E80562F43100DF
+- expected_values:
+    RR_RANGE_ROVER_DIST_SINCE_CLR: 254
+  response: 7E80562F43100FE

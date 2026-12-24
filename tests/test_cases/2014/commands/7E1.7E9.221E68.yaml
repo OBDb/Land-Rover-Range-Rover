@@ -7,5 +7,14 @@ test_cases:
     RR_RANGE_ROVER_1E68_RAW: 2
   response: 7E904621E6802
 - expected_values:
+    RR_RANGE_ROVER_1E68_RAW: 3
+  response: 7E904621E6803
+- expected_values:
+    RR_RANGE_ROVER_1E68_RAW: 5
+  response: 7E904621E6805
+- expected_values:
+    RR_RANGE_ROVER_1E68_RAW: 6
+  response: 7E904621E6806
+- expected_values:
     RR_RANGE_ROVER_1E68_RAW: 25
   response: 7E904621E6819

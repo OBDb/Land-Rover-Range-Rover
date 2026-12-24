@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_GEAR_ENGAGED: 70
   response: 7E904621E1F46
+- expected_values:
+    RR_RANGE_ROVER_GEAR_ENGAGED: 130
+  response: 7E904621E1F82

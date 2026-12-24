@@ -4,8 +4,20 @@ test_cases:
     RR_RANGE_ROVER_IAT: 63
   response: 7E80462F40F67
 - expected_values:
+    RR_RANGE_ROVER_IAT: 68
+  response: 7E80462F40F6C
+- expected_values:
     RR_RANGE_ROVER_IAT: 69
   response: 7E80462F40F6D
 - expected_values:
+    RR_RANGE_ROVER_IAT: 70
+  response: 7E80462F40F6E
+- expected_values:
+    RR_RANGE_ROVER_IAT: 71
+  response: 7E80462F40F6F
+- expected_values:
     RR_RANGE_ROVER_IAT: 72
   response: 7E80462F40F70
+- expected_values:
+    RR_RANGE_ROVER_IAT: 81
+  response: 7E80462F40F79

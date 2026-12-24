@@ -4,6 +4,18 @@ test_cases:
     RR_FUEL_T_SENS: 64.3968
   response: '7E8056204291020'
 - expected_values:
+    RR_FUEL_T_SENS: 68.8896
+  response: '7E8056204291140'
+- expected_values:
+    RR_FUEL_T_SENS: 71.136
+  response: 7E80562042911D0
+- expected_values:
+    RR_FUEL_T_SENS: 71.8848
+  response: '7E8056204291200'
+- expected_values:
+    RR_FUEL_T_SENS: 72.6336
+  response: '7E8056204291230'
+- expected_values:
     RR_FUEL_T_SENS: 73.3824
   response: '7E8056204291260'
 - expected_values:

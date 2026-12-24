@@ -4,5 +4,17 @@ test_cases:
     RR_RANGE_ROVER_RUN_TIME: 28
   response: 7E80562F41F001C
 - expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 605
+  response: 7E80562F41F025D
+- expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 638
+  response: 7E80562F41F027E
+- expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 862
+  response: 7E80562F41F035E
+- expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 981
+  response: 7E80562F41F03D5
+- expected_values:
     RR_RANGE_ROVER_RUN_TIME: 2143
   response: 7E80562F41F085F

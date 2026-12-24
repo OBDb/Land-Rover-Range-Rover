@@ -1,8 +1,23 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_FUEL_LEVEL: 34.5098
+  response: 7E80462F42F58
+- expected_values:
     RR_RANGE_ROVER_FUEL_LEVEL: 36.07843
   response: 7E80462F42F5C
 - expected_values:
     RR_RANGE_ROVER_FUEL_LEVEL: 36.47059
   response: 7E80462F42F5D
+- expected_values:
+    RR_RANGE_ROVER_FUEL_LEVEL: 93.33333
+  response: 7E80462F42FEE
+- expected_values:
+    RR_RANGE_ROVER_FUEL_LEVEL: 93.72549
+  response: 7E80462F42FEF
+- expected_values:
+    RR_RANGE_ROVER_FUEL_LEVEL: 94.11765
+  response: 7E80462F42FF0
+- expected_values:
+    RR_RANGE_ROVER_FUEL_LEVEL: 94.5098
+  response: 7E80462F42FF1
