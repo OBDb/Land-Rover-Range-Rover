@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F451
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_FUEL_TYPE: 3
+  response: 7E80462F45103

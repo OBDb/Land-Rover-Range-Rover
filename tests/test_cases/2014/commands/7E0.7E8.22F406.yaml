@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F406
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_SHRTFT1: -3.125
+  response: 7E80462F4067C
+- expected_values:
+    RR_RANGE_ROVER_SHRTFT1: 6.25
+  response: 7E80462F40688
+- expected_values:
+    RR_RANGE_ROVER_SHRTFT1: 7.8125
+  response: 7E80462F4068A
+- expected_values:
+    RR_RANGE_ROVER_SHRTFT1: 15.625
+  response: 7E80462F40694

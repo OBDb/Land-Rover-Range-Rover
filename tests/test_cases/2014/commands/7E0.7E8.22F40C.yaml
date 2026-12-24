@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_RPM: 639.5
+  response: 7E80562F40C09FE
+- expected_values:
+    RR_RANGE_ROVER_RPM: 661
+  response: 7E80562F40C0A54
+- expected_values:
+    RR_RANGE_ROVER_RPM: 730.5
+  response: 7E80562F40C0B6A
+- expected_values:
+    RR_RANGE_ROVER_RPM: 1668
+  response: 7E80562F40C1A10

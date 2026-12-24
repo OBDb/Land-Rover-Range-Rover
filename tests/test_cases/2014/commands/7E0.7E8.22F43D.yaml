@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F43D
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_CAT_TEMP_B2: 442.4
+  response: 7E80562F43D12D8
+- expected_values:
+    RR_RANGE_ROVER_CAT_TEMP_B2: 520.6
+  response: 7E80562F43D15E6
+- expected_values:
+    RR_RANGE_ROVER_CAT_TEMP_B2: 600.9
+  response: 7E80562F43D1909

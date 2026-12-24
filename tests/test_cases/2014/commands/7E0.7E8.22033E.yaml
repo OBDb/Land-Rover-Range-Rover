@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033E
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_P: 5639
+  response: 7E80562033E1607
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_P: 7031
+  response: 7E80562033E1B77
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_P: 8739
+  response: 7E80562033E2223
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_P: 11168
+  response: 7E80562033E2BA0

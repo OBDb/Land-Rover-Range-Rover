@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 28
+  response: 7E80562F41F001C
+- expected_values:
+    RR_RANGE_ROVER_RUN_TIME: 2143
+  response: 7E80562F41F085F

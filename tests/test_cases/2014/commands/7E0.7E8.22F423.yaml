@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 4410
+  response: 7E80562F42301B9
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 14520
+  response: 7E80562F42305AC
+- expected_values:
+    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 19710
+  response: 7E80562F42307B3

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F40F
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_IAT: 63
+  response: 7E80462F40F67
+- expected_values:
+    RR_RANGE_ROVER_IAT: 69
+  response: 7E80462F40F6D
+- expected_values:
+    RR_RANGE_ROVER_IAT: 72
+  response: 7E80462F40F70
