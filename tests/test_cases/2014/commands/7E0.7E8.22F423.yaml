@@ -4,26 +4,11 @@ test_cases:
     RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 3160
   response: 7E80562F423013C
 - expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 4410
-  response: 7E80562F42301B9
-- expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 6740
-  response: 7E80562F42302A2
-- expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 6930
-  response: 7E80562F42302B5
-- expected_values:
     RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 12680
   response: 7E80562F42304F4
 - expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 14350
-  response: 7E80562F423059B
-- expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 14450
-  response: 7E80562F42305A5
-- expected_values:
-    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 14520
-  response: 7E80562F42305AC
+    RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 12960
+  response: 7E80562F4230510
 - expected_values:
     RR_RANGE_ROVER_FUEL_RAIL_GAUGE_P: 19710
   response: 7E80562F42307B3

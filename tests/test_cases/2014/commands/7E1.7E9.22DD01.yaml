@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_DD01_RAW: 102610
   response: 7E90662DD010190D2
+- expected_values:
+    RR_RANGE_ROVER_DD01_RAW: 102612
+  response: 7E90662DD010190D4

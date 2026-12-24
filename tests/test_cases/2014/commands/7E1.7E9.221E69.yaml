@@ -7,6 +7,9 @@ test_cases:
     RR_RANGE_ROVER_GEARBOX_OIL_TEMP: 78
   response: 7E904621E6976
 - expected_values:
+    RR_RANGE_ROVER_GEARBOX_OIL_TEMP: 79
+  response: 7E904621E6977
+- expected_values:
     RR_RANGE_ROVER_GEARBOX_OIL_TEMP: 80
   response: 7E904621E6978
 - expected_values:

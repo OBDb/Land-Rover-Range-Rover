@@ -4,6 +4,9 @@ test_cases:
     RR_RANGE_ROVER_ENGINE_OIL_VOLUME_GAL: 1.63787
   response: 7E8046203F23E
 - expected_values:
+    RR_RANGE_ROVER_ENGINE_OIL_VOLUME_GAL: 1.66428
+  response: 7E8046203F23F
+- expected_values:
     RR_RANGE_ROVER_ENGINE_OIL_VOLUME_GAL: 1.95487
   response: 7E8046203F24A
 - expected_values:

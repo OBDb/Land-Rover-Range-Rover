@@ -4,5 +4,5 @@ test_cases:
     RR_RANGE_ROVER_LONGFT1: -4.6875
   response: 7E80462F4077A
 - expected_values:
-    RR_RANGE_ROVER_LONGFT1: 18.75
-  response: 7E80462F40798
+    RR_RANGE_ROVER_LONGFT1: 21.875
+  response: 7E80462F4079C
