@@ -4,5 +4,5 @@ test_cases:
     RR_RANGE_ROVER_MAP: 0
   response: 7E80462F40B00
 - expected_values:
-    RR_RANGE_ROVER_MAP: 87
-  response: 7E80462F40B57
+    RR_RANGE_ROVER_MAP: 92
+  response: 7E80462F40B5C
