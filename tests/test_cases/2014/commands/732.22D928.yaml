@@ -1,0 +1,11 @@
+command_id: 732.22D928
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_GEAR_SELECTOR: Park
+  response: 73A0462D92800
+- expected_values:
+    RR_RANGE_ROVER_GEAR_SELECTOR: Reverse
+  response: 73A0462D92801
+- expected_values:
+    RR_RANGE_ROVER_GEAR_SELECTOR: Drive
+  response: 73A0462D92803

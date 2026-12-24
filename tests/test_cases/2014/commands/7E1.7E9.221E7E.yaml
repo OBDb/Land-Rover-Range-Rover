@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221E7E
+test_cases:
+- expected_values:
+    RR_CLU_B_FILLING_P: 65516
+    RR_CLU_C_FILLING_P: 65523
+    RR_CLU_D_FILLING_P: 65514
+    RR_CLU_E_FILLING_P: 65533
+    RR_CLU_FILLING_P: 1
+  response: |-
+    7E9100D621E7E0001FF
+    7E921ECFFF3FFEAFFFD

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F404
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_LOAD_CALC: 16.86275
+  response: 7E80462F4042B
+- expected_values:
+    RR_RANGE_ROVER_LOAD_CALC: 20.39216
+  response: 7E80462F40434
+- expected_values:
+    RR_RANGE_ROVER_LOAD_CALC: 34.90196
+  response: 7E80462F40459
+- expected_values:
+    RR_RANGE_ROVER_LOAD_CALC: 40.78431
+  response: 7E80462F40468

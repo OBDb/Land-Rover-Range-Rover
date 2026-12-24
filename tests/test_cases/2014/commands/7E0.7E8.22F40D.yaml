@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F40D
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 0
+  response: 7E80462F40D00
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 1
+  response: 7E80462F40D01
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 10
+  response: 7E80462F40D0A
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 12
+  response: 7E80462F40D0C

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F411
+test_cases:
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_POS: 13.33333
+  response: 7E80462F41122
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_POS: 14.90196
+  response: 7E80462F41126
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_POS: 16.47059
+  response: 7E80462F4112A
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_POS: 19.21569
+  response: 7E80462F41131
