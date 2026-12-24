@@ -1,8 +1,20 @@
 command_id: 761.769.22197C
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_197C_RAW: 2260
+  response: 7690562197C08D4
+- expected_values:
+    RR_RANGE_ROVER_197C_RAW: 2290
+  response: 7690562197C08F2
+- expected_values:
     RR_RANGE_ROVER_197C_RAW: 2335
   response: 7690562197C091F
 - expected_values:
     RR_RANGE_ROVER_197C_RAW: 2385
   response: 7690562197C0951
+- expected_values:
+    RR_RANGE_ROVER_197C_RAW: 2390
+  response: 7690562197C0956
+- expected_values:
+    RR_RANGE_ROVER_197C_RAW: 2740
+  response: 7690562197C0AB4

@@ -1,8 +1,20 @@
 command_id: 7E0.7E8.22F447
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_THROTTLE_B: 12.15686
+  response: 7E80462F4471F
+- expected_values:
     RR_RANGE_ROVER_THROTTLE_B: 12.94118
   response: 7E80462F44721
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_B: 13.72549
+  response: 7E80462F44723
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_B: 14.11765
+  response: 7E80462F44724
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_B: 14.5098
+  response: 7E80462F44725
 - expected_values:
     RR_RANGE_ROVER_THROTTLE_B: 22.35294
   response: 7E80462F44739

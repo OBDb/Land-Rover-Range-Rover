@@ -1,8 +1,17 @@
 command_id: 761.769.22D11C
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_D11C_RAW: 91
+  response: 7690462D11C5B
+- expected_values:
     RR_RANGE_ROVER_D11C_RAW: 98
   response: 7690462D11C62
 - expected_values:
     RR_RANGE_ROVER_D11C_RAW: 99
   response: 7690462D11C63
+- expected_values:
+    RR_RANGE_ROVER_D11C_RAW: 100
+  response: 7690462D11C64
+- expected_values:
+    RR_RANGE_ROVER_D11C_RAW: 101
+  response: 7690462D11C65

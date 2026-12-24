@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_AMBIENT_TEMP: 33
   response: 7E80462F44649
+- expected_values:
+    RR_RANGE_ROVER_AMBIENT_TEMP: 36
+  response: 7E80462F4464C
+- expected_values:
+    RR_RANGE_ROVER_AMBIENT_TEMP: 37
+  response: 7E80462F4464D
+- expected_values:
+    RR_RANGE_ROVER_AMBIENT_TEMP: 38
+  response: 7E80462F4464E
+- expected_values:
+    RR_RANGE_ROVER_AMBIENT_TEMP: 39
+  response: 7E80462F4464F

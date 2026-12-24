@@ -4,11 +4,5 @@ test_cases:
     RR_RANGE_ROVER_SPARK_ADV: 0
   response: 7E80462F40E80
 - expected_values:
-    RR_RANGE_ROVER_SPARK_ADV: 9.5
-  response: 7E80462F40E93
-- expected_values:
-    RR_RANGE_ROVER_SPARK_ADV: 11
-  response: 7E80462F40E96
-- expected_values:
-    RR_RANGE_ROVER_SPARK_ADV: 16.5
-  response: 7E80462F40EA1
+    RR_RANGE_ROVER_SPARK_ADV: 22.5
+  response: 7E80462F40EAD

@@ -7,8 +7,26 @@ test_cases:
     RR_RANGE_ROVER_SPEED: 1
   response: 7E80462F40D01
 - expected_values:
+    RR_RANGE_ROVER_SPEED: 2
+  response: 7E80462F40D02
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 4
+  response: 7E80462F40D04
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 5
+  response: 7E80462F40D05
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 6
+  response: 7E80462F40D06
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 7
+  response: 7E80462F40D07
+- expected_values:
     RR_RANGE_ROVER_SPEED: 10
   response: 7E80462F40D0A
 - expected_values:
     RR_RANGE_ROVER_SPEED: 12
   response: 7E80462F40D0C
+- expected_values:
+    RR_RANGE_ROVER_SPEED: 255
+  response: 7E80462F40DFF

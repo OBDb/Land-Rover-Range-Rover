@@ -1,14 +1,8 @@
 command_id: 7E0.7E8.22F443
 test_cases:
 - expected_values:
-    RR_RANGE_ROVER_LOAD_ABS: 23.52941
-  response: 7E80562F443003C
-- expected_values:
-    RR_RANGE_ROVER_LOAD_ABS: 36.86275
-  response: 7E80562F443005E
-- expected_values:
-    RR_RANGE_ROVER_LOAD_ABS: 47.84314
-  response: 7E80562F443007A
+    RR_RANGE_ROVER_LOAD_ABS: 19.21569
+  response: 7E80562F4430031
 - expected_values:
     RR_RANGE_ROVER_LOAD_ABS: 51.76471
   response: 7E80562F4430084

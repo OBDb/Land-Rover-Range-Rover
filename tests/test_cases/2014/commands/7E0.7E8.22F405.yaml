@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F405
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_COOLANT_TEMP: 81
+  response: 7E80462F40579
+- expected_values:
+    RR_RANGE_ROVER_COOLANT_TEMP: 85
+  response: 7E80462F4057D
+- expected_values:
     RR_RANGE_ROVER_COOLANT_TEMP: 86
   response: 7E80462F4057E
 - expected_values:

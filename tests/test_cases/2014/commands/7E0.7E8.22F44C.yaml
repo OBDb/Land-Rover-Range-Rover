@@ -1,11 +1,29 @@
 command_id: 7E0.7E8.22F44C
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 3.13725
+  response: 7E80462F44C08
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 3.52941
+  response: 7E80462F44C09
+- expected_values:
     RR_RANGE_ROVER_THROTTLE_CMD: 3.92157
   response: 7E80462F44C0A
 - expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 4.31373
+  response: 7E80462F44C0B
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 4.70588
+  response: 7E80462F44C0C
+- expected_values:
     RR_RANGE_ROVER_THROTTLE_CMD: 5.09804
   response: 7E80462F44C0D
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 5.4902
+  response: 7E80462F44C0E
+- expected_values:
+    RR_RANGE_ROVER_THROTTLE_CMD: 5.88235
+  response: 7E80462F44C0F
 - expected_values:
     RR_RANGE_ROVER_THROTTLE_CMD: 7.84314
   response: 7E80462F44C14

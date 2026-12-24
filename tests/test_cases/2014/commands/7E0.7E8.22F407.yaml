@@ -1,14 +1,8 @@
 command_id: 7E0.7E8.22F407
 test_cases:
 - expected_values:
-    RR_RANGE_ROVER_LONGFT1: -0.78125
-  response: 7E80462F4077F
+    RR_RANGE_ROVER_LONGFT1: -4.6875
+  response: 7E80462F4077A
 - expected_values:
-    RR_RANGE_ROVER_LONGFT1: 5.46875
-  response: 7E80462F40787
-- expected_values:
-    RR_RANGE_ROVER_LONGFT1: 12.5
-  response: 7E80462F40790
-- expected_values:
-    RR_RANGE_ROVER_LONGFT1: 14.0625
-  response: 7E80462F40792
+    RR_RANGE_ROVER_LONGFT1: 18.75
+  response: 7E80462F40798
