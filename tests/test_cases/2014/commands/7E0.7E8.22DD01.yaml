@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     RR_RANGE_ROVER_ODO: 102614
   response: 7E80662DD010190D6
+- expected_values:
+    RR_RANGE_ROVER_ODO: 102620
+  response: 7E80662DD010190DC
