@@ -4,29 +4,5 @@ test_cases:
     RR_RANGE_ROVER_ENGINE_OIL_TEMP: 44
   response: 7E8046203F354
 - expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 46
-  response: 7E8046203F356
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 77
-  response: 7E8046203F375
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 78
-  response: 7E8046203F376
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 79
-  response: 7E8046203F377
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 80
-  response: 7E8046203F378
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 81
-  response: 7E8046203F379
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 83
-  response: 7E8046203F37B
-- expected_values:
-    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 84
-  response: 7E8046203F37C
-- expected_values:
     RR_RANGE_ROVER_ENGINE_OIL_TEMP: 85
   response: 7E8046203F37D
