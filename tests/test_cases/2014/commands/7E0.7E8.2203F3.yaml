@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.2203F3
 test_cases:
 - expected_values:
+    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 44
+  response: 7E8046203F354
+- expected_values:
+    RR_RANGE_ROVER_ENGINE_OIL_TEMP: 46
+  response: 7E8046203F356
+- expected_values:
     RR_RANGE_ROVER_ENGINE_OIL_TEMP: 77
   response: 7E8046203F375
 - expected_values:
